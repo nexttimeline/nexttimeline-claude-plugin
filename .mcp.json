@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nexttimeline": {
+      "command": "powershell.exe",
+      "args": ["-NoLogo", "-NoProfile", "-NonInteractive", "-ExecutionPolicy", "RemoteSigned", "-File", "${CLAUDE_PLUGIN_ROOT}/server/relay.ps1"]
+    }
+  }
+}
