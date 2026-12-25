@@ -10,6 +10,20 @@ Edit the video project open in [NextTimeline](https://nexttimeline.studio) by as
 
 It does not work in ordinary Claude chats, on the web or on a phone, because the editor runs on your own computer.
 
+## Install
+
+In Claude Code, run these two commands one after the other:
+
+```text
+/plugin marketplace add nexttimeline/nexttimeline-claude-plugin
+```
+
+```text
+/plugin install nexttimeline@nexttimeline-studio
+```
+
+Then start a new Claude Code session.
+
 ## Connect
 
 1. Open your project in NextTimeline.
