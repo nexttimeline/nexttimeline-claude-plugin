@@ -1,0 +1,8 @@
+{
+  "name": "nexttimeline-studio",
+  "description": "NextTimeline plugins for Claude",
+  "owner": { "name": "NextTimeline" },
+  "plugins": [
+    { "name": "nexttimeline", "source": "./", "description": "Edit the video project open in NextTimeline on your Windows PC by asking Claude." }
+  ]
+}

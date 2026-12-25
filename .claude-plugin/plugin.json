@@ -1,0 +1,10 @@
+{
+  "name": "nexttimeline",
+  "displayName": "NextTimeline",
+  "version": "0.1.0",
+  "description": "Edit the video project open in NextTimeline on your Windows PC: cut, trim, caption, mix audio, add graphics and check the timeline by asking Claude.",
+  "author": { "name": "NextTimeline", "url": "https://nexttimeline.studio" },
+  "homepage": "https://nexttimeline.studio",
+  "network": { "hosts": ["127.0.0.1"] },
+  "keywords": ["video", "video-editing", "captions", "timeline", "windows"]
+}
